@@ -146,7 +146,7 @@ says so: narrower options don't make it smaller. A failure is a tool error that 
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/deutsche-digitale-bibliothek-cli/blob/main/LICENSING.md)).
 Data: the DDB's API serves only metadata under CC0 1.0
 (https://creativecommons.org/publicdomain/zero/1.0/): free to use, commercially too, no
