@@ -1,0 +1,15 @@
+{
+  "repo": "deutsche-digitale-bibliothek-cli",
+  "bin": "ddb",
+  "example": "ddb search Goethe",
+  "de": {
+    "title": "Bestände aus Archiven, Bibliotheken und Museen",
+    "by": "Deutsche Digitale Bibliothek",
+    "text": "`ddb` durchsucht die Deutsche Digitale Bibliothek mit Millionen Objekten aus Archiven, Bibliotheken, Museen und Forschungseinrichtungen."
+  },
+  "en": {
+    "title": "Holdings of archives, libraries and museums",
+    "by": "Deutsche Digitale Bibliothek",
+    "text": "`ddb` searches the Deutsche Digitale Bibliothek with millions of objects from archives, libraries, museums and research institutions."
+  }
+}
